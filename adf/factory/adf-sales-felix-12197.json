@@ -1,0 +1,16 @@
+{
+	"name": "adf-sales-felix-12197",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "346a9b76-56b5-40b3-97b3-5b91984eb0a3",
+		"tenantId": "520c3d60-b01d-4b28-938c-95d9a27c7119"
+	}
+}
