@@ -1,0 +1,10 @@
+{
+	"name": "ls_adls_sales",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://stsalesfelix16698.dfs.core.windows.net/"
+		}
+	}
+}
