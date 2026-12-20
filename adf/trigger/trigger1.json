@@ -10,7 +10,7 @@
 					"type": "PipelineReference"
 				},
 				"parameters": {
-					"ingestDate": "2026-12-01"
+					"ingestDate": "@formatDateTime(trigger().startTime,'yyyy-MM-dd')"
 				}
 			}
 		],
