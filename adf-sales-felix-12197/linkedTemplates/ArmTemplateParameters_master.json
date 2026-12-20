@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-sales-felix-12197"
+		},
+		"ls_adls_sales_properties_typeProperties_url": {
+			"value": "https://stsalesfelix16698.dfs.core.windows.net/"
+		},
+		"trigger_csv_properties_pl_ingest_sales_parameters_ingestDate": {
+			"value": "@formatDateTime(trigger().startTime,'yyyy-MM-dd')"
+		},
+		"trigger_csv_properties_typeProperties_scope": {
+			"value": "/subscriptions/283c97d0-a61e-4b51-a9ed-7533341f4b9b/resourceGroups/rg-sales-lakehouse-dev/providers/Microsoft.Storage/storageAccounts/stsalesfelix16698"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
