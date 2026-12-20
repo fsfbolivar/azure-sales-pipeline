@@ -8,6 +8,9 @@
 				"pipelineReference": {
 					"referenceName": "pl_ingest_sales",
 					"type": "PipelineReference"
+				},
+				"parameters": {
+					"ingestDate": "2026-12-01"
 				}
 			}
 		],
